@@ -1,0 +1,72 @@
+Abra o seu terminal, e crie um diretório chamado `myapp/logs`:
+```bash
+mkdir -p myapp/logs
+```
+Entre no diretório com o comando:
+```bash
+cd myapp/logs
+```
+Nesse diretório crie um arquivo chamado `myapp-backend.log` e adicione o seguinte conteúdo:
+```bash
+2024-09-01 10:05:21 ERROR: Database connection failed.
+2024-09-01 10:06:10 INFO: Retrying database connection...
+2024-09-01 10:07:35 ERROR: Database connection failed.
+2024-09-01 10:09:55 INFO: Database connection established.
+2024-09-01 11:00:00 INFO: SENSITIVE_DATA: User password is 12345.
+2024-09-01 11:10:00 INFO: User logged in with username: admin.
+2024-09-01 12:30:45 ERROR: SENSITIVE_DATA: Unauthorized access attempt from IP 192.168.1.10.
+2024-09-01 13:00:00 ERROR: SENSITIVE_DATA: Credit card information exposed.
+2024-09-01 13:05:00 INFO: Backup completed successfully.
+2024-09-01 14:15:30 INFO: Application running smoothly.
+2024-09-01 14:20:10 ERROR: Disk space low on /var.
+2024-09-01 15:00:00 INFO: Application shut down for maintenance.
+2024-09-01 16:30:00 ERROR: Database connection failed.
+2024-09-01 16:30:00 ERROR: Database connection failed.
+2024-09-01 16:35:00 ERROR: Disk space low on /var.
+2024-09-01 16:40:00 ERROR: Disk space low on /var.
+2024-09-01 17:00:00 INFO: Maintenance completed.
+2024-09-01 17:15:45 ERROR: Application crash due to memory leak.
+2024-09-01 18:05:21 INFO: Application restarted.
+2024-09-01 19:30:00 INFO: User admin logged out.
+2024-09-02 09:15:22 ERROR: SENSITIVE_DATA: User password reset request with token 98765.
+2024-09-02 10:00:30 INFO: SENSITIVE_DATA: User email: user@example.com accessed sensitive data.
+2024-09-02 11:20:11 ERROR: SENSITIVE_DATA: Failed login attempt with username: guest.
+2024-09-02 12:45:00 INFO: SENSITIVE_DATA: API key leaked: ABCD1234EFGH5678.
+2024-09-02 13:30:00 INFO: Scheduled maintenance started.
+2024-09-02 14:15:00 ERROR: Database connection failed during maintenance.
+2024-09-02 15:00:00 INFO: Maintenance completed.
+2024-09-03 08:00:00 INFO: SENSITIVE_DATA: User credit card last four digits: 1234.
+2024-09-03 09:45:00 ERROR: Unauthorized access attempt from IP 192.168.1.15.
+2024-09-03 10:30:00 INFO: User admin logged in from IP 10.0.0.2.
+2024-09-03 11:00:00 INFO: Application settings updated by user: admin.
+2024-09-03 12:00:00 ERROR: SENSITIVE_DATA: Database backup contains sensitive information.
+```
+Em seguida, crie outro arquivo chamado `myapp-frontend.log` e adicione o seguinte conteúdo:
+```bash
+2024-09-01 10:05:21 INFO: Frontend initialized successfully.
+2024-09-01 10:15:00 ERROR: Failed to load user profile for user ID 12345.
+2024-09-01 10:20:10 INFO: SENSITIVE_DATA: User email: user@example.com fetched profile data.
+2024-09-01 10:30:45 INFO: User admin navigated to dashboard.
+2024-09-01 11:05:00 INFO: SENSITIVE_DATA: Session token for user admin is active.
+2024-09-01 11:30:00 ERROR: SENSITIVE_DATA: Failed login attempt for username: admin.
+2024-09-01 12:00:00 INFO: User admin logged out successfully.
+2024-09-01 13:00:00 INFO: Frontend rendering completed for page: /adoption.
+2024-09-01 14:15:30 ERROR: SENSITIVE_DATA: Credit card information exposed in logs.
+2024-09-01 15:00:00 INFO: Application theme switched to dark mode by user admin.
+2024-09-02 09:30:00 INFO: SENSITIVE_DATA: User password changed for user ID 67890.
+2024-09-02 10:00:00 ERROR: Unable to fetch data from the API: 500 Internal Server Error.
+2024-09-02 11:45:00 INFO: User logged in with username: guest.
+2024-09-02 12:30:00 INFO: SENSITIVE_DATA: User session initiated with token: TOKEN1234.
+2024-09-02 13:00:00 ERROR: Invalid token used for API request.
+2024-09-03 08:15:00 INFO: User admin updated account settings.
+2024-09-03 09:00:00 ERROR: SENSITIVE_DATA: User IP 10.0.0.3 accessed sensitive endpoint.
+2024-09-03 10:30:00 INFO: SENSITIVE_DATA: API key for external service accessed.
+2024-09-03 11:00:00 INFO: User admin logged out successfully.
+2024-09-03 12:00:00 INFO: Frontend performance metrics collected.
+```
+Por fim, crie arquivos vazios chamados `app.config` e `relatorio.txt`. Para isso você pode utilizar o comando `touch`:
+```bash
+touch app.config
+touch relatorio.txt
+```
+
